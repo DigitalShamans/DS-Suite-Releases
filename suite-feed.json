@@ -12,10 +12,10 @@
     },
     {
       "id": "ds.spreadsheet",
-      "version": "0.13",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.59/DSSpreadsheet_Setup.exe",
-      "sha256": "67a7333b24f2f2636d998000a54e911647a6c1f2b9147ed7ff51ae1f58f16dc3",
-      "sizeBytes": 53527871
+      "version": "0.14",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.60/DSSpreadsheet_Setup.exe",
+      "sha256": "53282f0284cb164d24b80429841b9dd55f78d7665c8d4a89ec7f45bbd17077d2",
+      "sizeBytes": 53529584
     },
     {
       "id": "ds.cost-calculator",
