@@ -61,10 +61,10 @@
     },
     {
       "id": "ds.artwork-manager",
-      "version": "0.01.1",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.55/DSArtworkManager_Setup.exe",
-      "sha256": "15e878ea0da2bbe4915b0b4f87776cec87fcc301c93fce5a208235fbd3f98ec6",
-      "sizeBytes": 43636000
+      "version": "0.02",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.64/DSArtworkManager_Setup.exe",
+      "sha256": "ed2fc7faa32e1f54e20d91914857abdcb420c10848c4de8c9eea95772292d27e",
+      "sizeBytes": 43673400
     }
   ]
 }
