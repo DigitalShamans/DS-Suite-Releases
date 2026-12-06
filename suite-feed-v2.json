@@ -54,10 +54,10 @@
     },
     {
       "id": "ds.gallery-editor",
-      "version": "0.40",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.82/DSGalleryEditor_Setup.exe",
-      "sha256": "26a700a7d46e85872955e581a7f7b64aa11e9fe96be2f86f8bdbad82700e6b2e",
-      "sizeBytes": 62910815
+      "version": "0.40.5",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.84/DSGalleryEditor_Setup.exe",
+      "sha256": "97c2ee86d4860dc5f04ccefa099b3f9ba766fafc1f5db9524f23b6a7855e43dc",
+      "sizeBytes": 62905636
     },
     {
       "id": "ds.artwork-manager",
