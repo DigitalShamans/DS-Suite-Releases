@@ -1,4 +1,15 @@
 {
   "schemaVersion": 1,
-  "documents": []
+  "documents": [
+    {
+      "appId": "ds.artwork-manager",
+      "id": "file-inspection-guide",
+      "type": "Guide",
+      "title": "DS Artwork Manager - File Inspection Guide",
+      "version": "1.00",
+      "downloadUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/docs-artwork-manager-file-inspection-v1.00/artwork-manager-file-inspection-guide-1.00.pdf",
+      "sha256": "5287bbb90e5af248eb1de9539fccaba34976e77f4d4a717bd09286c841f6815f",
+      "sizeBytes": 125652
+    }
+  ]
 }
