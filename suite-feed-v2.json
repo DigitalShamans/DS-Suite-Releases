@@ -5,10 +5,10 @@
   "apps": [
     {
       "id": "ds.image-processor",
-      "version": "1.25",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.76/DSImageProcessor_Setup.exe",
-      "sha256": "9a24b79c87a8f75260e3bee134e2a6a27dde621521c117099b923d30023133d8",
-      "sizeBytes": 71393689
+      "version": "1.29.1",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.93/DSImageProcessor_Setup.exe",
+      "sha256": "166f977a4c3f4dfdd74eae0ba4b6c2c892865dcca74e2f0c1902d57157f95998",
+      "sizeBytes": 81899649
     },
     {
       "id": "ds.spreadsheet",
@@ -54,17 +54,17 @@
     },
     {
       "id": "ds.gallery-editor",
-      "version": "1.03.1",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.91/DSGalleryEditor_Setup.exe",
-      "sha256": "2f319ec52fab546c78504b9d86b7a40f01521868f8c141f54b08485e19c85e94",
-      "sizeBytes": 72810633
+      "version": "1.07.6",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.93/DSGalleryEditor_Setup.exe",
+      "sha256": "3ee7b011db90b9edd0ccb4f6bac7796668c835ec6bf7e6c9618aa613e94927a5",
+      "sizeBytes": 72899140
     },
     {
       "id": "ds.artwork-manager",
-      "version": "0.52",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.89/DSArtworkManager_Setup.exe",
-      "sha256": "2506305e68af4e7853c4a165c09c0ebb3c3d307f43cebc910e0c66a9aa7b998a",
-      "sizeBytes": 44010988
+      "version": "1.05.5",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.93/DSArtworkManager_Setup.exe",
+      "sha256": "095b07dfe661a991405a1cd24dd8c94fa7608eaddc4d7d2ccbc87e0a491a14cb",
+      "sizeBytes": 52344343
     }
   ]
 }
