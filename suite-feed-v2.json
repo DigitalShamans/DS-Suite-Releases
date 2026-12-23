@@ -33,10 +33,10 @@
     },
     {
       "id": "ds.pdf-editor",
-      "version": "1.23",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.51/DSPDFStudio_Setup.exe",
-      "sha256": "1b7653585725f7ad655d1028a3ec0fb557481b877158c020e06ecbfa5d7dceca",
-      "sizeBytes": 241025035
+      "version": "1.32.5",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.95/DSPDFEditor_Setup.exe",
+      "sha256": "bc579bf7689c0219e3275b999eede7c25e70279cefe715d9723f498857e61744",
+      "sizeBytes": 283299707
     },
     {
       "id": "ds.text-editor",
