@@ -19,10 +19,10 @@
     },
     {
       "id": "ds.cost-calculator",
-      "version": "1.19",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.06/DSCostCalculator_Setup.exe",
-      "sha256": "bc62865590c22bcdb259a79aea9342a9e8a90db78f7b980dadd7d97911a9d2ff",
-      "sizeBytes": 648011
+      "version": "1.21",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.96/DSCostCalculator_Setup.exe",
+      "sha256": "afad7f7fdd97c0776371b6674f05e7ba817cffd054cfac29e73c438f3ef67736",
+      "sizeBytes": 27446019
     },
     {
       "id": "ds.suite-manager",
@@ -47,10 +47,10 @@
     },
     {
       "id": "ds.production-manager",
-      "version": "0.01",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.14/DSProductionManager_Setup.exe",
-      "sha256": "486eb80e17dae9dd5a3d790a3d4fe75f6789d1a26277f8a69f0c27199a3ba4bb",
-      "sizeBytes": 43726110
+      "version": "0.02",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.96/DSProductionManager_Setup.exe",
+      "sha256": "a6c3de6475200bd7523cf1715e1f04e874c9ae754741787313c0f4dba1dc3826",
+      "sizeBytes": 43735944
     },
     {
       "id": "ds.gallery-editor",
