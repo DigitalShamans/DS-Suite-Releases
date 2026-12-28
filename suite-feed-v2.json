@@ -68,10 +68,10 @@
     },
     {
       "id": "ds.pool-of-artists",
-      "version": "0.10.9",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.118/DSNetworkingAndRecruitmentManager_Setup.exe",
-      "sha256": "8c554575d12161ed4b0dfdb2d657c5e97fe649a8df8c49be22e3953bb0130eeb",
-      "sizeBytes": 48296513
+      "version": "0.10.10",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.120/DSNetworkingAndRecruitmentManager_Setup.exe",
+      "sha256": "a6ecf6654597d3ae7ec1d2c4ae7706d3ebf1052030eefecf68de1a67370ee466",
+      "sizeBytes": 48288433
     }
   ]
 }
