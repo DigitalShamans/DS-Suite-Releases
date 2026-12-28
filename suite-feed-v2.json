@@ -54,24 +54,24 @@
     },
     {
       "id": "ds.gallery-editor",
-      "version": "1.07.9",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.99/DSGalleryEditor_Setup.exe",
-      "sha256": "41681b0dc1cce662b49268ba2be934d5d90312b45feec473e4c1dfe3c192ac44",
-      "sizeBytes": 73147362
+      "version": "1.07.10",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.100/DSGalleryEditor_Setup.exe",
+      "sha256": "b64edab61087773ef8815e94a43819e7eba32b6622ccc04ffe4f5259edbee50f",
+      "sizeBytes": 72900174
     },
     {
       "id": "ds.artwork-manager",
-      "version": "1.05.5",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.93/DSArtworkManager_Setup.exe",
-      "sha256": "095b07dfe661a991405a1cd24dd8c94fa7608eaddc4d7d2ccbc87e0a491a14cb",
-      "sizeBytes": 52344343
+      "version": "1.09.11",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.100/DSArtworkManager_Setup.exe",
+      "sha256": "952893e6863feaf60876e75c04add7b3c9365eb8277e434a6122f788feda4ada",
+      "sizeBytes": 52395493
     },
     {
       "id": "ds.pool-of-artists",
-      "version": "0.10",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.99/DSNetworkingAndRecruitmentManager_Setup.exe",
-      "sha256": "f8179f0cb8055e034e55afe1b4c44552a92fc72b8cb62ec9aa61dc2c5db6adcc",
-      "sizeBytes": 48426196
+      "version": "0.10.1",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.100/DSNetworkingAndRecruitmentManager_Setup.exe",
+      "sha256": "56858afec556a13e3d60dc11464776da31138c05a4a8b2fa6142b5335c4296ab",
+      "sizeBytes": 48271642
     }
   ]
 }
