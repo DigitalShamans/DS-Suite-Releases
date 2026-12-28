@@ -26,10 +26,10 @@
     },
     {
       "id": "ds.suite-manager",
-      "version": "1.18.3",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.94/DSSuiteManager_Setup.exe",
-      "sha256": "9e73749a69e8799797777bae0d7c749c23e48102e14a31f560fe476afb210c06",
-      "sizeBytes": 200502886
+      "version": "1.18.5",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.102/DSSuiteManager_Setup.exe",
+      "sha256": "6267cdc2394a517fbf2d992d09e322323a78291361b8a0d36fdb1c3689bf3d30",
+      "sizeBytes": 227369628
     },
     {
       "id": "ds.pdf-editor",
