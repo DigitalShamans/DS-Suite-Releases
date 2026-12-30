@@ -5,10 +5,10 @@
   "apps": [
     {
       "id": "ds.image-processor",
-      "version": "1.30.1",
-      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.98/DSImageProcessor_Setup.exe",
-      "sha256": "91d038f80f7bbff3675540a2986b9407f64a6300f796ae6c8cb53fc08e192af3",
-      "sizeBytes": 81932622
+      "version": "1.30.2",
+      "packageUrl": "https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.140/DSImageProcessor_Setup.exe",
+      "sha256": "4234b9fba7d0a1656e41a99ff6e05e05b155a899d699f21f295e9f901415ab16",
+      "sizeBytes": 81932922
     },
     {
       "id": "ds.spreadsheet",
