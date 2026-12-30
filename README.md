@@ -1,18 +1,17 @@
 # Digital Shamans Suite
 
-Public Windows installers and update manifests for Digital Shamans Suite.
+Install DS Suite Manager to check for updates, or download individual Windows x64 apps. Each app has its own Start menu entry and can run independently.
 
-Download the Suite Manager or an individual application from [Releases](https://github.com/DigitalShamans/DS-Suite-Releases/releases). Apps install and open independently. The offline Suite Manager installer includes the three initial application installers.
+**[Current versions and individual downloads](https://github.com/DigitalShamans/DS-Suite-Releases/tree/update-feed#current-downloads)**
 
-| Application | Initial version |
-| --- | --- |
-| Suite Manager | 0.01 |
-| Image Processor | 1.20 |
-| Spreadsheet Editor | 0.02 |
-| Cost Estimation Calculator | 1.18 |
+The list uses the same installer links as Suite Manager. For earlier releases of Image Processor or any other app, see [all releases](https://github.com/DigitalShamans/DS-Suite-Releases/releases).
 
-The stable update feed is `https://github.com/DigitalShamans/DS-Suite-Releases/releases/latest/download/suite-feed.json`. This link becomes available when the first release is published.
+## Update feeds
 
-Application source is maintained separately. Company data, documents, profiles, diagnostics and credentials do not belong in this repository. Use each app's included notices for third-party license information.
+The [full feed](https://github.com/DigitalShamans/DS-Suite-Releases/blob/update-feed/suite-feed-v2.json) lists each published version, installer URL, byte count and SHA-256 checksum. The [compatibility feed](https://github.com/DigitalShamans/DS-Suite-Releases/blob/update-feed/suite-feed.json) keeps the original four apps available to older Managers.
 
-The initial Windows preview was cross-compiled and checked through automated tests and extracted-installer verification. Native Windows acceptance and a genuine higher-version update test are still required. Code signing is deferred.
+Manager feed downloads are available for [current versions](https://github.com/DigitalShamans/DS-Suite-Releases/releases/latest/download/suite-feed-v2.json) and [older versions](https://github.com/DigitalShamans/DS-Suite-Releases/releases/latest/download/suite-feed.json). The [latest release](https://github.com/DigitalShamans/DS-Suite-Releases/releases/latest) contains both feeds and the installers updated together in that release. Unchanged apps keep their earlier download links.
+
+## About this repository
+
+This repository hosts public installers and update information. Source code is maintained separately. Keep company data, documents, profiles, diagnostics and credentials private. Third-party license notices ship with each app. Code signing is deferred.
