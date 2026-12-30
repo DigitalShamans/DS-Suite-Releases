@@ -14,7 +14,7 @@ Install DS Suite Manager to check for updates, or download individual Windows x6
 | DS PDF Editor | [Download 1.32.5](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.95/DSPDFEditor_Setup.exe) |
 | Text Editor | [Download 0.35](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.97/DSTextEditor_Setup.exe) |
 | Gamified Production Manager | [Download 0.02](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.96/DSProductionManager_Setup.exe) |
-| DS Gallery Editor | [Download 1.07.13](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.137/DSGalleryEditor_Setup.exe) |
+| DS Gallery Editor | [Download 1.07.14](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.139/DSGalleryEditor_Setup.exe) |
 | DS Artwork Manager | [Download 1.10.6](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.119/DSArtworkManager_Setup.exe) |
 | DS Networking and Recruitment Manager | [Download 0.10.26](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.135/DSNetworkingAndRecruitmentManager_Setup.exe) |
 <!-- /suite-downloads -->
