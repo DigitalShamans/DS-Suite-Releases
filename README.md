@@ -10,7 +10,7 @@ Install DS Suite Manager to check for updates, or download individual Windows x6
 | Image Processor | [Download 1.30.3](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.143/DSImageProcessor_Setup.exe) |
 | Spreadsheet Editor | [Download 0.20](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.144/DSSpreadsheet_Setup.exe) |
 | Cost Estimation Calculator | [Download 1.22](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.144/DSCostCalculator_Setup.exe) |
-| DS Suite Manager | [Download 1.18.20](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.147/DSSuiteManager_Setup.exe) |
+| DS Suite Manager | [Download 1.18.21](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.148/DSSuiteManager_Setup.exe) |
 | DS PDF Editor | [Download 1.34](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.144/DSPDFEditor_Setup.exe) |
 | Text Editor | [Download 0.36](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.144/DSTextEditor_Setup.exe) |
 | Gamified Production Manager | [Download 0.03](https://github.com/DigitalShamans/DS-Suite-Releases/releases/download/suite-v0.143/DSProductionManager_Setup.exe) |
